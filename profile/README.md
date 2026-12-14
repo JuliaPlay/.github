@@ -16,23 +16,27 @@
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://github.com/JuliaPlay/PuttSolver.jl"><img src="https://raw.githubusercontent.com/JuliaPlay/PuttSolver.jl/main/assets/demo.gif" alt="A golf ball tries several putts, each closer, until one drops in the hole"></a>
+<td width="58%"><a href="https://github.com/JuliaPlay/PuttSolver.jl"><img src="https://raw.githubusercontent.com/JuliaPlay/PuttSolver.jl/main/assets/demo.gif" alt="A golf ball tries several putts, each closer, until one drops in the hole"></a></td>
+<td width="42%" valign="middle">
 <h3><a href="https://github.com/JuliaPlay/PuttSolver.jl">PuttSolver.jl</a></h3>
 A golf ball works out its own putt on a hilly green, by taking gradients straight through the ODE solver.<br><br>
 <img src="https://img.shields.io/badge/OrdinaryDiffEq.jl-60ad51?style=flat-square" alt="OrdinaryDiffEq.jl">
 <img src="https://img.shields.io/badge/ForwardDiff.jl-60ad51?style=flat-square" alt="ForwardDiff.jl">
 <img src="https://img.shields.io/badge/Makie.jl-3a4152?style=flat-square" alt="Makie.jl">
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/JuliaPlay/WindTunnel.jl"><img src="https://raw.githubusercontent.com/JuliaPlay/WindTunnel.jl/main/assets/demo.gif" alt="Smoke curling into blue and red swirls behind three red dots"></a>
+</tr>
+<tr>
+<td width="58%"><a href="https://github.com/JuliaPlay/WindTunnel.jl"><img src="https://raw.githubusercontent.com/JuliaPlay/WindTunnel.jl/main/assets/demo.gif" alt="Smoke curling into blue and red swirls behind three red dots"></a></td>
+<td width="42%" valign="middle">
 <h3><a href="https://github.com/JuliaPlay/WindTunnel.jl">WindTunnel.jl</a></h3>
 Draw any shape and watch the air swirl past it: wakes, eddies and vortex streets, live. Runs on the CPU or a GPU.<br><br>
 <img src="https://img.shields.io/badge/KernelAbstractions.jl-6682df?style=flat-square" alt="KernelAbstractions.jl">
 <img src="https://img.shields.io/badge/Makie.jl-3a4152?style=flat-square" alt="Makie.jl">
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/JuliaPlay/GrayScott.jl"><img src="https://raw.githubusercontent.com/JuliaPlay/GrayScott.jl/main/assets/demo.gif" alt="Five drops growing into a network of purple stripes"></a>
+</tr>
+<tr>
+<td width="58%"><a href="https://github.com/JuliaPlay/GrayScott.jl"><img src="https://raw.githubusercontent.com/JuliaPlay/GrayScott.jl/main/assets/demo.gif" alt="Five drops growing into a network of purple stripes"></a></td>
+<td width="42%" valign="middle">
 <h3><a href="https://github.com/JuliaPlay/GrayScott.jl">GrayScott.jl</a></h3>
 Two chemicals, two numbers, and patterns that look alive: spots, stripes, mazes and dividing cells.<br><br>
 <img src="https://img.shields.io/badge/OrdinaryDiffEq.jl-aa79c1?style=flat-square" alt="OrdinaryDiffEq.jl">
