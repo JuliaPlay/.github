@@ -14,6 +14,7 @@ If you want to add a new one, follow this page.
   | `blue`   | `#6682df` | WindTunnel's accent |
   | `green`  | `#60ad51` | PuttSolver's accent |
   | `purple` | `#aa79c1` | GrayScott's accent |
+  | `amber`  | `#e5a24a` | HeatPlate's accent: heat needs a warm colour |
   | `red`    | `#d5635c` | the thing you touch, in every project: the hole, the obstacle you draw, the drop you place |
 
 - Each project has one accent colour. Scalar fields use `play_colormap(accent)`, signed fields use
@@ -69,6 +70,7 @@ Same sections, same order:
 5. **How it works**: the model and the method, equations welcome.
 6. **Built with**: the Julia packages that do the work, linked.
 7. **Play with the code**: two or three ideas for changes, linking the `good first issue` label.
+8. **Where to go next**: two or three production packages for people who want to go further, one line each.
 
 ## GIF
 
