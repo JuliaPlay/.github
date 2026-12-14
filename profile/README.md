@@ -43,6 +43,15 @@ Two chemicals, two numbers, and patterns that look alive: spots, stripes, mazes 
 <img src="https://img.shields.io/badge/Makie.jl-3a4152?style=flat-square" alt="Makie.jl">
 </td>
 </tr>
+<tr>
+<td width="58%"><a href="https://github.com/JuliaPlay/HeatPlate.jl"><img src="https://raw.githubusercontent.com/JuliaPlay/HeatPlate.jl/main/assets/demo.gif" alt="Three heaters warming a metal plate, with the finite-element mesh drawn over it"></a></td>
+<td width="42%" valign="middle">
+<h3><a href="https://github.com/JuliaPlay/HeatPlate.jl">HeatPlate.jl</a></h3>
+Click to heat a metal plate and watch the finite-element mesh carry the heat across. Show the mesh, refine it, and see how the method works.<br><br>
+<img src="https://img.shields.io/badge/Ferrite.jl-e5a24a?style=flat-square" alt="Ferrite.jl">
+<img src="https://img.shields.io/badge/Makie.jl-3a4152?style=flat-square" alt="Makie.jl">
+</td>
+</tr>
 </table>
 
 ## Try one
