@@ -7,7 +7,7 @@ If you want to add a new one, follow this page.
 
 - The theme lives in [`theme/theme.jl`](theme/theme.jl). Each package copies it verbatim to `src/theme.jl`,
   and CI checks the copy matches this repo. Change the theme here first, then update the copies.
-- Dark background and lighter tints of Julia's four logo colours:
+- Dark background and lighter tints of Julia's four logo colours, plus one accent per project:
 
   | name     | hex       | used for |
   |----------|-----------|----------|
