@@ -57,6 +57,8 @@ Built with `play_figure(title, subtitle; accent)`:
 - Use the community packages that do the job well (OrdinaryDiffEq, ForwardDiff, KernelAbstractions, ...)
   and name them in the README. Showing what they can do is half the point.
 - Julia 1.10 and newer. MIT licence.
+- Releases: register with `@JuliaRegistrator register` in a commit comment; the TagBot workflow (copy of
+  `templates/TagBot.yml`) then tags the release.
 - Docstrings on exported functions; keep other comments rare and short.
 
 ## README
@@ -74,5 +76,12 @@ Same sections, same order:
 
 ## GIF
 
-`demo("assets/demo.gif")` writes it: 960x576, 20 fps, about 6 seconds, under 6 MB. It is committed at
-`assets/demo.gif` and shown at the top of the README and on the org page.
+`demo("demo.gif")` records 960x576 at 20 fps for about 6 seconds. Commit it as `assets/demo.gif`, shown at the top of
+the README. If it is bigger than about 3 MB, re-encode it first (this took WindTunnel from 5.8 MB to 3.7 MB):
+
+```
+ffmpeg -i demo.gif -vf "fps=15,scale=720:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=64:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:diff_mode=rectangle" -loop 0 assets/demo.gif
+```
+
+The org page uses a smaller copy of each demo, kept in this repo as `profile/assets/card-<Name>.gif` (600 px wide,
+12 fps, 64 colours, same command with `fps=12` and `scale=600`), so the front page stays light.
